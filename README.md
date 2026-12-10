@@ -2,6 +2,8 @@
 
 Compare signature size and speed for ed25519, Falcon-512, ML-DSA-44, and SLH-DSA-SHA2-128s, and estimate the byte size of a minimal XRPL Payment. SHRINCS is not measured.
 
+![Median signature size over 100 trials. The vertical axis is logarithmic.](signature_sizes.png)
+
 ## Windows: liboqs-python 0.16.0.2 with liboqs 0.17.0
 
 The pinned wrapper is `liboqs-python==0.16.0.2`. On Windows, build **liboqs 0.17.0** yourself with MSVC and point the wrapper at that install with `OQS_INSTALL_PATH`. The compiled `oqs.dll` is not part of this repository.
@@ -33,7 +35,7 @@ Tag `0.17.0` is commit `53cad902c0e2b9104de2497c0cf2c86d1f6a2b83`. `STD` enables
 Python 3.11 or newer. This machine has 3.11.9.
 
 ```powershell
-cd C:\Users\Adi\pq-signature-size-test
+cd pq-signature-size-test
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
@@ -68,3 +70,5 @@ python -m pytest tests/test_fips205_sha2_128s.py -v
 - liboqs `tests/test_acvp_vectors.py` skips signature ACVP tests on Windows, and this repository does not use that runner. External cases go through liboqs-python. Internal cases call the exported `slh_sign_internal` and `slh_verify_internal` symbols. Deterministic external signing feeds `pk.seed` through `OQS_randombytes`, because the public sign entry always draws 16 bytes.
 - A failure reports the NIST group and case id only. Key and signature bytes stay out of the pytest output.
 - SHRINCS is not measured.
+
+Prepared with the help of AI.
