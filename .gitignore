@@ -1,0 +1,11 @@
+.env
+*.pem
+*.key
+*seed*
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.dll
+build/
+tests/acvp/

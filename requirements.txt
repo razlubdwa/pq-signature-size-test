@@ -1,0 +1,8 @@
+# Stage 2 pins. bench.py imports PyNaCl and liboqs-python only.
+# matplotlib is unused until the Stage 5 chart. pytest runs tests/.
+# matplotlib 3.11.2 requires Python >= 3.11. pytest 9.2.0 requires Python >= 3.10.
+# Versions checked on PyPI 2026-12-09 (latest non-yanked releases).
+PyNaCl==1.6.2
+liboqs-python==0.16.0.2
+matplotlib==3.11.2
+pytest==9.2.0

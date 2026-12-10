@@ -1,0 +1,5 @@
+algorithm,mechanism,pk_bytes,pk_xrpl_bytes,sig_min_bytes,sig_median_bytes,sig_max_bytes,keygen_median_ms,sign_median_ms,verify_median_ms,payment_estimate_bytes,ratio_vs_ed25519,trials
+ed25519,ed25519,32,33,64,64,64,0.0301,0.0307,0.0905,171,1.0000,100
+Falcon-512,Falcon-512,897,897,651,655,660,6.7736,0.2254,0.0520,1628,9.5205,100
+ML-DSA-44,ML-DSA-44,1312,1312,2420,2420,2420,0.0661,0.1926,0.0716,3808,22.2690,100
+SLH-DSA-SHA2-128s,SLH_DSA_PURE_SHA2_128S,32,32,7856,7856,7856,76.2418,587.1174,0.6011,7963,46.5673,100
